@@ -1,0 +1,23 @@
+Alice Johnson
+Email: alice.johnson.ui@gmail.com
+Phone: +1-555-0388
+Portfolio: alicecodes.dev
+
+PROFESSIONAL SUMMARY
+Creative and visual-focused Frontend Developer with 3+ years of experience specializing in single-page applications (SPAs), responsive layouts, and modern UI/UX design.
+
+TECHNICAL SKILLS
+- Languages: JavaScript, TypeScript, HTML, CSS, SQL
+- Frameworks: React, Angular, Tailwind CSS, Bootstrap
+- Tools: Git, GitHub, Figma, UI/UX design patterns, System Design
+- Databases: MongoDB, SQLite
+
+WORK EXPERIENCE
+Lead UI Engineer | DesignVibe Studio | 2024 - Present
+- Architected modular React components for high-traffic SaaS landing pages, improving page loading performance by 45%.
+- Implemented responsive styling utilizing Tailwind CSS and worked closely with designers using Figma to deliver pixel-perfect UI/UX interfaces.
+- Collaborated with Node.js backend developers to integrate REST APIs and WebSocket endpoints.
+
+Frontend Web Developer | Pixels & Code | 2023 - 2024
+- Created interactive interfaces using Angular and TypeScript.
+- Configured GitHub repositories, handled pull requests, and automated deployment hosting configurations.
